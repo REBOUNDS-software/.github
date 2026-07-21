@@ -1,3 +1,5 @@
+![REBOUNDS Logo](rebounds_logo.png "REBOUNDS Logo")
+
 # Welcome to REBOUNDS 👋
 
 > **Reflecting your needs.**
